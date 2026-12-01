@@ -104,7 +104,10 @@ print(len(vocales)) #Imprime: 5
 numerosAleatorios = [2, 20, 67, 8, 34, 1, 50]
 
 
-
+wata = 2
+watita = wata/2
+total = watita
+print(f'watita {watita}')
 
 # 📏 Ejemplos de funciones para secuencias
 # len(secuencia): devuelve la longitud (cantidad de elementos) de una secuencia.
